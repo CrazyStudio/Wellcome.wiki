@@ -18,4 +18,4 @@ The next part is to describe the project in more detail.
 **The Business need section should:**
 * Give an overall description of what the project’s about.
 * A description of the key areas or features to be addressed.
-     ** Themeforest: What gap do this project solve in the marketplace?
+     * Themeforest: What gap do this project solve in the marketplace?
