@@ -10,18 +10,26 @@
 
 2. **Business need (Why) -** The next part is to describe the project in more detail. 
 
-    * Give an overall description of what the project’s about.
-    * A description of the key areas or features to be addressed.
+    * **Give an overall description of what the project’s about**
        * What gap do this project solve in the marketplace?
+       * What would be the definition of success for this particular WordPress theme?
+       * What specific audience is the theme for?
+       * What is the expected value for this type of theme?
+       * What value do this project provide beyond money?
+
+    * **A description of the key areas or features to be addressed**
+       * What is your theme’s primary content type?
+       * Do you need to plan for any other types of content that will be included in the mix?
+       * What are the key features required to deliver the theme’s core content?
+       * What will the overall design layout look like?
+
+    * **A definition of the specific business benefit that the project will realise**
+       * 
 
 
 
 
 
-
-What would be the definition of success for your particular WordPress theme? 
-
-What is the mission statement for your theme?
 
 ## Letting Your Content Lead the Way
 
