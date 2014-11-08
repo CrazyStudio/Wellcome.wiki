@@ -1,0 +1,1 @@
+[Readme - By Pixelwars](http://themes.pixelwars.org/readme-wp/)
