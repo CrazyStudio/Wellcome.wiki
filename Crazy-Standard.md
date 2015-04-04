@@ -2,36 +2,40 @@
 
 # PHP
 
-# SASS
+# SASS Code Standard
 
 * Default z-index start at 10
 
-### _bits file
+## _bits file
 The _bits is the file that store all global variables, colours and simple mix-ins. Its kind of like a fast dumping ground when you create a theme. Make sure that this file is not to big.
 
-Use map-get() when referring to colours.
+### **Tips and Tricks**
 
-`
-**_bits.scss**
+**Use map-get() when referring to colours.**
 
-$ui-color: (
-  brand         : #0081BA,
-  brand-light   : #9ACCE2,
-  brand-dark    : #036,
-  bad-news      : #C60C0C,
-  good-news     : #97C70A
-);
+>  **_bits.scss**
 
-`
+>  $ui-color: (
 
-`
-** references **
+>    brand         : #0081BA,
 
-.foo {
-  color: map-get($ui-color, brand);
-}
+>    brand-light   : #9ACCE2,
 
-`
+>    brand-dark    : #036,
+
+>    bad-news      : #C60C0C,
+
+>    good-news     : #97C70A
+
+>  );
+
+
+> **references in other file**
+
+> .foo {
+>   color: map-get($ui-color, brand);
+> }
+
 
 
 
