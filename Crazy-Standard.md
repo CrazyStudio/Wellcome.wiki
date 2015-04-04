@@ -12,9 +12,6 @@ Add something in the future:
 
 **Bad:** `site_header` 
 
-* Use dash 
-
-
 # git
 
 When creating a new branch:
