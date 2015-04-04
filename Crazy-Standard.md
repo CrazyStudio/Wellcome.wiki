@@ -5,15 +5,21 @@ When creating a new branch:
 * underscore as space
 * Informing 
 
+**Great:** `git branch site_header_html`
+
+**Great:** `git branch site_header_to_wordpress`
+
+**Great:** `git branch site_header_to_redux`
+
 Good: `git branch new_feature`
 
 Good: `git branch new_longer_feature_name`
 
-Bad: `newFeature`
+Bad: `git branch newFeature`
 
-Bad: `something_23124`
+Bad: `git branch something_23124`
 
-Bad: `New_feature`
+Bad: `git branch New_feature`
 
 # HTML
 
