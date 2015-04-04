@@ -1,6 +1,6 @@
 Add something in the future:
 
-* Use underscore in Sass variables as colours and also mix-ins. 
+* Use underscore in Sass variables as colours and mix-ins. 
 
 **Good:** `$site_static_color`
 
