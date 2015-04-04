@@ -2,6 +2,12 @@
 
 # PHP
 
+**Adding a filter or action.**
+
+**Use:** `add_filter( 'wp_title'...` _( a space and single quotes )_
+
+Not: `add_filter( "wp_title"...` or `add_filter('wp_title'...`
+
 # SASS Code Standard
 
 * Default z-index start at 10
