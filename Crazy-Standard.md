@@ -8,7 +8,7 @@ Add something in the future:
 
 * Use dash in all HTML id's and classes.
 
-**Good:** `#site-header`
+**Good:** `site-header`
 
 **Bad:** `site_header` 
 
