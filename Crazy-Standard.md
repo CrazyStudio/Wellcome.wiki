@@ -1,8 +1,16 @@
 Add something in the future:
 
 * Use underscore in Sass variables as colours and also mix-ins. 
+
 **Good:** `$site_static_color`
+
 **Bad:** `$site-static-color`
+
+* Use dash in all HTML id's and classes.
+
+**Good:** `#site-header`
+
+**Bad:** `site_header` 
 
 * Use dash 
 
