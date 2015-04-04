@@ -1,3 +1,12 @@
+Add something in the future:
+
+* Use underscore in Sass variables as colours and also mix-ins. 
+**Good:** `$site_static_color`
+**Bad:** `$site-static-color`
+
+* Use dash 
+
+
 # git
 
 When creating a new branch:
