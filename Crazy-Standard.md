@@ -1,3 +1,16 @@
+# git
+
+When creating a new branch:
+* Small caps
+* underscore as space
+* Informing 
+
+Good: `git branch new_feature`
+Good: `git branch new_longer_feature_name`
+Bad: `newFeature`
+Bad: `something_23124`
+Bad: `New_feature`
+
 # HTML
 
 # PHP
