@@ -15,15 +15,10 @@ This is a ordering system where you take outside-in approach. You take the most 
 **All CSS properties, in order.**
 
     display: ;
-
     position: ;
-
     top: ;
-
     right: ;
-
     bottom: ;
-
     left: ;
  
 
