@@ -1,5 +1,3 @@
-# SASS Code Standard
-
 Table of content:
 
 1. Structure
@@ -7,6 +5,27 @@ Table of content:
 3. Properties
 4. Property Ordering
 5. Vendor Prefixes
+
+### Property Ordering - Concentric CSS
+This is a ordering system where you take outside-in approach. You take the most important items and go down in important and how the box model apply the properties.  
+
+* All production ready code needs to be in this format.
+* We use a link-break between the property groups.
+
+**All CSS properties, in order.**
+
+   display: ;
+   position: ;
+   top: ;
+   right: ;
+   bottom: ;
+   left: ;
+ 
+
+Credit: brandon-rhodes
+
+
+
 
 
 * Default z-index start at 10
@@ -40,4 +59,3 @@ The _bits is the file that store all global variables, colours and simple mix-in
 > .foo {
 >   color: map-get($ui-color, brand);
 > }
-
