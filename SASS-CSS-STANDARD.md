@@ -14,17 +14,17 @@ This is a ordering system where you take outside-in approach. You take the most 
 
 **All CSS properties, in order.**
 
-   display: ;
+    display: ;
 
-   position: ;
+    position: ;
 
-   top: ;
+    top: ;
 
-   right: ;
+    right: ;
 
-   bottom: ;
+    bottom: ;
 
-   left: ;
+    left: ;
  
 
 Credit: brandon-rhodes
