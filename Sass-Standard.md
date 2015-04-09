@@ -1,12 +1,23 @@
 Table of content:
 
-1. Structure
-2. Selectors
-3. Properties
-4. Property Ordering
-5. Vendor Prefixes
+JavaScript
+Property Ordering - Concentric CSS
 
-### 4. Property Ordering - Concentric CSS
+Credit: https://gist.github.com/fat/a47b882eb5f84293c4ed
+
+## JavaScript
+
+syntax: `js-<targetName>`
+
+JavaScript-specific classes reduce the risk that changing the structure or theme of components will inadvertently affect any required JavaScript behaviour and complex functionality. It is not necessary to use them in every case, just think of them as a tool in your utility belt. If you are creating a class, which you don't intend to use for styling, but instead only as a selector in JavaScript, you should probably be adding the `js-` prefix. In practice this looks like this:
+
+```html
+<a href="/login" class="btn btn-primary js-login"></a>
+```
+
+**Again, JavaScript-specific classes should not, under any circumstances, be styled.**
+
+### Property Ordering - Concentric CSS
 This is a ordering system where you take outside-in approach. You take the most important items and go down in important and how the box model apply the properties.  
 
 * All production ready code needs to be in this format.
