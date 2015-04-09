@@ -16,9 +16,9 @@ JavaScript-specific classes reduce the risk that changing the structure or theme
 <a href="/login" class="btn btn-primary js-login"></a>
 ```
 
-***
-
 **Again, JavaScript-specific classes should not, under any circumstances, be styled.**
+
+***
 
 ## Property Ordering - Concentric CSS
 This is a ordering system where you take outside-in approach. You take the most important items and go down in important and how the box model apply the properties.  
