@@ -1,6 +1,7 @@
 Table of content:
 
 JavaScript
+
 Property Ordering - Concentric CSS
 
 Credit: https://gist.github.com/fat/a47b882eb5f84293c4ed
